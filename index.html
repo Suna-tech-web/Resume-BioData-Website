@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Sunanda S</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="index.html">Sunanda S</a>
+  <button id="menu" aria-expanded="false">Menu</button>
+  <nav><a href="index.html" class="active" aria-current="page">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a href="contact.html">Contact</a></nav>
+  <button id="theme">Dark mode</button>
+</header>
+<main>
+<div class="hero">
+ <div>
+  <h1>Hello, I'm Sunanda.</h1>
+  <p>I am a Computer Science and Engineering student at PES Institute of Technology and Management, Shivamogga.</p>
+  <p>I like <strong id="typed">software development</strong><span class="caret"></span></p>
+  <a class="btn" href="resume.html">View my resume</a> <a class="btn ghost" href="contact.html">Contact me</a>
+ </div>
+ <div class="term">
+  <div class="term-top"><span></span><span></span><span></span> sunanda@portfolio</div>
+  <div id="out" role="log">Type help, or tap a command.</div>
+  <div class="cmds"><button>about</button><button>skills</button><button>projects</button><button>contact</button><button>clear</button></div>
+  <form id="term"><label for="cmd">$</label><input id="cmd" autocomplete="off" autocapitalize="off" placeholder="type a command"></form>
+ </div>
+</div>
+<div class="grid">
+<section class="card"><h2>About me</h2><div><p>I am interested in software development, programming and learning new technologies.</p></div></section>
+<section class="card"><h2>Featured project</h2><div><h3>Student Skill-Gap and Career Path Analyzer</h3><p>A web-based application that helps students identify skill gaps and explore suitable career paths.</p></div></section>
+</div>
+<section class="card checker"><h2>Try it: mini skill-gap checker</h2><div>
+<p>Pick a career and tick the skills you already have.</p>
+<label>Career <select id="career"><option>Web developer</option><option>Data analyst</option><option>Java developer</option></select></label>
+<div id="skills" class="ticks"></div>
+<progress id="score" max="100" value="0" aria-label="Skill match"></progress>
+<p id="gap" role="status"></p>
+</div></section>
+</main>
+<footer>&copy; 2026 Sunanda S</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
